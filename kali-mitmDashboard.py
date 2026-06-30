@@ -9,7 +9,7 @@ from scapy.all import ARP, Ether, srp
 import subprocess
 import os
 import requests as req
-import socket  # ← ONLY ADDED THIS LINE
+import socket  
 
 app = Flask(__name__)
 
@@ -458,7 +458,7 @@ HTML_TEMPLATE = '''
 </html>
 '''
 
-# Routes 
+# ----------Routes -------------------------------
 
 @app.route('/')
 def index():
@@ -605,7 +605,7 @@ def get_msgs():
     return jsonify([])
 
 
-# Startup 
+# --------------Startup ------------------------------
 
 def cleanup():
     if attack_active:
